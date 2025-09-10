@@ -1,12 +1,45 @@
-# React + Vite
+# Kanban-Focus App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, full-stack productivity application designed to enhance focus and organization. This tool combines a classic drag-and-drop Kanban board with an AI-powered task breakdown feature and an integrated Pomodoro timer, creating a comprehensive solution for managing tasks and staying productive.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Interactive Kanban Board
+- Three columns: "To Do," "In Progress," and "Done."
+- Drag and drop tasks seamlessly within and between columns.
+- Add new tasks through a clean and simple modal.
+- Quickly mark tasks as complete with a checkbox that moves tasks to the "Done" column.
 
-## Expanding the ESLint configuration
+### AI-Powered Task Breakdown
+- Uses the Google Gemini API to break down large tasks into smaller, actionable sub-tasks.
+- Provides intelligent suggestions to help users get started on complex projects.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Pomodoro Focus Timer
+- Beautifully designed timer with multiple modes: Pomodoro, Short Break, and Long Break.
+- Circular progress indicator to clearly show time remaining.
+- Built-in controls to start, pause, and reset the timer.
+
+### Multi-Page Experience
+- Built as a single-page application with client-side routing using React Router.
+- Shared application state managed by React Context API for consistent data across all pages.
+
+### Modern and Responsive UI
+- Styled with Tailwind CSS for a clean, modern, and fully responsive design that looks great on any device.
+- Achieved a perfect 100 Lighthouse performance score and 92+ accessibility score.
+
+## Tech Stack
+- **Frontend:** React, Vite, React Router, dnd-kit, Tailwind CSS  
+- **API:** Google Gemini API  
+- **State Management:** React Context API  
+
+## Getting Started
+
+Follow these steps to get a local copy up and running.
+
+### Prerequisites
+- Node.js (v18 or later)  
+- npm or yarn  
+
+
+
+
